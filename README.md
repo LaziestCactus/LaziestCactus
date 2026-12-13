@@ -1,7 +1,5 @@
 ### Hi, I'm Richard
 
-CS at UCLA, incoming SDE intern at AWS. I like working close to the system: low-level infrastructure, tools for AI agents, and efficient LLM fine-tuning.
-
 Some things I've built here:
 
 - [**sumLoRA**](https://github.com/LaziestCactus/sumLoRA): composing LoRA adapters by simple addition, no retraining. Code for [arXiv:2508.11985](https://arxiv.org/abs/2508.11985)
