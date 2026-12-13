@@ -1,6 +1,6 @@
 ### Hi, I'm Richard
 
-CS at UCLA (Math concentration), incoming SDE intern at AWS. I like working close to the system: low-level infrastructure, tools for AI agents, and efficient LLM fine-tuning.
+CS at UCLA, incoming SDE intern at AWS. I like working close to the system: low-level infrastructure, tools for AI agents, and efficient LLM fine-tuning.
 
 Some things I've built here:
 
