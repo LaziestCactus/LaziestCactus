@@ -1,7 +1,8 @@
 ### Hi, I'm Richard
 
-CS at UCLA (Math concentration), incoming M.Eng. in EECS at UC Berkeley. I like working close to the system: low-level infrastructure, tools for AI agents, and efficient LLM fine-tuning.
+CS at UCLA (Math concentration), incoming SDE intern at AWS. I like working close to the system: low-level infrastructure, tools for AI agents, and efficient LLM fine-tuning.
 
+- **Amazon (AWS)**, Software Development Engineer Intern (incoming, 2027)
 - **Qualcomm**, System Software Engineer Intern (Summer 2026): IPC library for ARM TrustZone
 - **TikTok**, Software Engineer Intern (Spring 2026): agent tooling and knowledge retrieval
 - **ELFIN CubeSat** (NASA), Software Engineer Intern and team lead (Summer 2025)
